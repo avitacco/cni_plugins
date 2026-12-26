@@ -1,6 +1,11 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
+## Release 1.1.4
+
+* Default version is now 1.10.0
+* Adding Ubuntu 26.04 to supported list
+
 ## Release 1.1.3
 
 * Default version is now 1.9.1
